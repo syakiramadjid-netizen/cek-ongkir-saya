@@ -1,0 +1,32 @@
+body {
+  background-color: #b1fcd4;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.kotak-ongkir {
+  background-color: rgb(253, 206, 206);
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+select {
+  padding: 10px;
+  width: 90%;
+  font-size: 16px;
+  border-radius: 5px;
+}
+button {
+  padding: 10px 25px;
+  background-color: #ffb8b8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #78c5c5;
+}
